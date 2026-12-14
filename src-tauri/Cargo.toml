@@ -16,13 +16,13 @@ name = "shellfin_lib"
 crate-type = ["staticlib", "cdylib", "rlib"]
 
 [build-dependencies]
-tauri-build = { version = "=2.7.4", features = [] }
+tauri-build = { version = "=2.7.6", features = [] }
 
 [dependencies]
-tauri = { version = "=2.12.4", features = [] }
+tauri = { version = "=2.12.5", features = [] }
 tauri-plugin-dialog = "=2.8.4"       # Rust-side only (no JS permissions)
-tauri-plugin-opener = "=2.7.2"         # Rust-side only (reveal paths, open http(s) links)
-tauri-plugin-notification = "=2.8.0"   # Rust-side only (OS notifications); no JS permission
+tauri-plugin-opener = "=2.7.3"         # Rust-side only (reveal paths, open http(s) links)
+tauri-plugin-notification = "=2.8.1"   # Rust-side only (OS notifications); no JS permission
 # Updater: signed self-update (minisign, §9.8). Rust-side only, no JS permission. rustls with
 # ring (no aws-lc, no OpenSSL); system proxy settings honoured; `zip` off (v1-compatible bundles only).
 tauri-plugin-updater = { version = "=2.14.1", default-features = false, features = ["rustls-tls", "system-proxy"] }
@@ -30,11 +30,11 @@ tauri-plugin-updater = { version = "=2.14.1", default-features = false, features
 # only, no JS commands or permissions; no new crates in the tree (windows-sys / zbus 5 / tokio are
 # already there).
 tauri-plugin-single-instance = "=2.5.5"
-russh = { version = "=0.65.0", default-features = false, features = ["ring", "rsa", "flate2"] }
+russh = { version = "=0.65.1", default-features = false, features = ["ring", "rsa", "flate2"] }
 russh-sftp = "=3.0.1"
 tokio = { version = "=1.54.1", features = ["sync", "time", "net", "io-util", "macros", "fs"] }
-serde = { version = "=1.0.229", features = ["derive"] }
-serde_json = "=1.0.154"
+serde = { version = "=1.0.230", features = ["derive"] }
+serde_json = "=1.0.157"
 bytes = "=1.12.1"
 futures-util = "=0.3.34"
 thiserror = "=2.0.21"
@@ -43,14 +43,14 @@ tracing-subscriber = { version = "=0.3.23", features = ["env-filter", "fmt"] }
 tracing-appender = "=0.2.5"
 keyring = "=4.2.0"
 notify-debouncer-mini = "=0.7.0"
-encoding_rs = "=0.8.42"
+encoding_rs = "=0.8.44"
 glob = "=0.3.4"
-uuid = { version = "=1.29.0", features = ["v4", "serde"] }
+uuid = { version = "=1.29.2", features = ["v4", "serde"] }
 zeroize = "=1.9.1"
 ring = "=0.17.14"
 base64 = "=0.23.1"
 ts-rs = "=12.0.1"
-url = "=2.5.8"
+url = "=2.5.9"
 
 [target.'cfg(windows)'.dependencies]
 windows-sys = { version = "=0.61.2", features = ["Win32_Foundation", "Win32_Security", "Win32_Security_Authorization",

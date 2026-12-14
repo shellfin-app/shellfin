@@ -51,6 +51,9 @@ ignore = [
   # glib 0.18 (Tauri's gtk-rs stack on Linux): unsound VariantStrIter iterator impls; we do not
   # use that API. Reported by cargo-audit and, with `unsound = "all"` above, by cargo-deny too.
   { id = "RUSTSEC-2024-0429", reason = "glib 0.18 VariantStrIter unsound; Tauri Linux stack, API unused" },
+  # chrono (russh-sftp 3 file attributes, russh-util ← russh): unmaintained, not a vulnerability;
+  # no maintained release to move to. Pulled only by the russh stack; drop once russh/russh-sftp move off it.
+  { id = "RUSTSEC-2026-0543", reason = "chrono unmaintained; transitive via russh-sftp/russh-util, no alternative yet" },
 ]
 # The ignore lists in this file and src-tauri/.cargo/audit.toml must stay identical.
 

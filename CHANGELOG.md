@@ -19,6 +19,14 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
   memory by sending endless EXT_INFO messages (GHSA-4p9f-7p9m-5vfg), and it can no longer hang a terminal or file
   transfer by declaring a maximum packet size of zero (GHSA-fw5c-8223-6h42). The update also fixes the channel window
   accounting and a busy loop when the keepalive timer fires before login.
+- russh 0.65.1: the shared secret of the key exchange is no longer handed on before the server's host key is
+  verified, and a key is no longer signed after the agent was locked. Pageant 0.2.5 caps the size of a reply from
+  the Windows agent.
+- Cryptography and parsing libraries are updated: ecdsa 0.17.1 and p521 0.14.1 (an ECDSA P-521 key used for a
+  prehashed signature could be disclosed, RUSTSEC-2026-0675, RUSTSEC-2026-0662), curve25519-dalek 5.1.0
+  (RUSTSEC-2026-0620), serde_json 1.0.157 (stack overflow on deeply nested input, RUSTSEC-2026-0649/0650/0659),
+  url 2.5.9 (RUSTSEC-2026-0592), cookie 0.18.4 (RUSTSEC-2026-0594) and rustix 1.1.6 (RUSTSEC-2026-0486). Tauri is
+  updated to 2.12.5.
 
 ## [0.2.0] - 2026-10-26
 
