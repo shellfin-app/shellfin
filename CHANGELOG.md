@@ -7,6 +7,8 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 
 ## [Unreleased]
 
+## [0.2.1] - 2026-12-15
+
 ### Fixed
 
 - Long release notes in the update dialog no longer stop in the middle of a sentence. When the notes of a version do
@@ -335,7 +337,8 @@ rpm) and macOS 11+ on Apple Silicon (DMG). 32-bit Windows and Intel Macs are not
 - Dual licensing under MIT OR Apache-2.0, contribution guide, security policy, code of conduct and `AGENTS.md`
   onboarding for AI coding agents.
 
-[Unreleased]: https://github.com/shellfin-app/shellfin/compare/v0.2.0...HEAD
+[Unreleased]: https://github.com/shellfin-app/shellfin/compare/v0.2.1...HEAD
+[0.2.1]: https://github.com/shellfin-app/shellfin/compare/v0.2.0...v0.2.1
 [0.2.0]: https://github.com/shellfin-app/shellfin/compare/v0.1.1...v0.2.0
 [0.1.1]: https://github.com/shellfin-app/shellfin/compare/v0.1.0...v0.1.1
 [0.1.0]: https://github.com/shellfin-app/shellfin/releases/tag/v0.1.0
