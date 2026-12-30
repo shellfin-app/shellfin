@@ -583,7 +583,7 @@ jobs:
           node-version: 24.22.1
           package-manager-cache: false
 
-      - uses: taiki-e/install-action@86f7a0ffb25f40114606501a311ebcfaf882ea32 # v2.88.0
+      - uses: taiki-e/install-action@4fead11d320dd82fe0017341561c0da863a5896b # v2.91.7
         with:
           tool: cargo-cyclonedx@0.5.9
 
